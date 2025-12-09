@@ -1,0 +1,7 @@
+{
+  "name": "AGI Automation Agent",
+  "description": "A conversational AI voice agent powered by Gemini Live API representing AGI Automation Hub.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
